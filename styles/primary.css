@@ -6,10 +6,23 @@
   font-style: normal;
 }
 
-body { background: #0F1F3D; color: #FFAE9E; font-family: "Titillium Web", sans-serif; letter-spacing: .15rem; padding: 1rem; }
+body {
+	background-image: url("./images/background.JPG");
+	background: #0F1F3D;
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-blend-mode: multiply;
+	color: #FFAE9E;
+	font-family: "Titillium Web", sans-serif;
+	text-transform: lowercase;
+	letter-spacing: .15rem;
+	padding: 1rem; }
 
-header, main, footer { margin: 4rem 0; }
+header, main, footer { margin: 2rem 0; }
 
 h1, h2, h3, h4, h5, h6 { font-weight: 200; letter-spacing: .38rem; font-size: 4rem; }
 
-small { color: #FF7E73; }
+h1 { margin-bottom: 1rem; }
+
+small { color: #FF7E73; font-size: .62rem; display: block; margin: 2rem 0; }
+small a { color: #FF7E73; text-decoration: none; }
