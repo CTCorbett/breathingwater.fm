@@ -7,10 +7,11 @@
 }
 
 body {
-	background: #0F1F3D, url("./images/background.jpg");
+	background-color: #0F1F3D;
+	background-image: url("../images/bg-opt.JPG");
 	background-size: cover;
 	background-repeat: no-repeat;
-	background-blend-mode: multiply;
+	background-blend-mode: overlay;
 	color: #FFAE9E;
 	font-family: "Titillium Web", sans-serif;
 	text-transform: lowercase;
@@ -21,7 +22,14 @@ header, main, footer { margin: 2rem 0; }
 
 h1, h2, h3, h4, h5, h6 { font-weight: 200; letter-spacing: .38rem; font-size: 4rem; }
 
-h1 { margin-bottom: 1rem; }
+h1 {
+	background: linear-gradient(#FFD1C2 24%, #FF7E73, #AB3842, #FF7E73 90%);
+	background-clip: text;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .62));
+	margin-bottom: 1rem;
+}
 
 small { color: #FF7E73; font-size: .62rem; display: block; margin: 2rem 0; }
 small a { color: #FF7E73; text-decoration: none; }
