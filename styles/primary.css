@@ -16,7 +16,10 @@ body {
 	font-family: "Titillium Web", sans-serif;
 	text-transform: lowercase;
 	letter-spacing: .15rem;
-	padding: 1rem; }
+	padding: 1rem;
+	width: 100vw;
+	height: 100vh;
+}
 
 header, main, footer { margin: 2rem 0; }
 
