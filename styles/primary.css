@@ -7,8 +7,7 @@
 }
 
 body {
-	background-image: url("./images/background.JPG");
-	background: #0F1F3D;
+	background: #0F1F3D, url("./images/background.jpg");
 	background-size: cover;
 	background-repeat: no-repeat;
 	background-blend-mode: multiply;
